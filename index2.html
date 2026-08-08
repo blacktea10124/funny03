@@ -1,0 +1,115 @@
+﻿<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的常用網站導覽</title>
+    
+    <style>
+        /* 1. 設定背景圖片 */
+        body {
+            font-family: Arial, "Microsoft JhengHei", sans-serif;
+            margin: 0;
+            padding: 50px 20px;
+            text-align: center;
+            
+            /* 背景圖片設定 */
+            background-image: url('https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+
+        /* 主標題樣式 */
+        h2 {
+            color: #FFFFFF;
+            text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.8);
+            margin-bottom: 40px;
+        }
+
+        /* 2. 社交媒體/網站區塊容器 (CSS Flexbox) */
+        .social-container {
+            display: flex;
+            justify-content: center; /* 區塊整體置中 */
+            flex-wrap: wrap;        /* 畫面變窄時自動換行 */
+            gap: 25px;              /* 圖示之間的距離 */
+            max-width: 900px;       /* 限制最大寬度，讓多個按鈕換行看起來更整齊 */
+            margin: 0 auto;
+        }
+
+        /* 3. 個別圖片連結的圓形外框樣式 */
+        .social-container a {
+            background-color: #ffffff; /* 圓形白底 */
+            padding: 15px;
+            border-radius: 50%;        /* 變成圓形 */
+            width: 80px;               /* 圓形容器寬度 */
+            height: 80px;              /* 圓形容器高度 */
+            display: flex;             /* 讓 Logo 在圓形中置中 */
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25); /* 陰影效果 */
+            transition: transform 0.2s, box-shadow 0.2s; /* 動畫效果 */
+            text-decoration: none;
+        }
+
+        /* 滑鼠移上去時放大並加深陰影 */
+        .social-container a:hover {
+            transform: scale(1.12);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.35);
+        }
+
+        /* 4. 圖示圖片大小控制 */
+        .social-container img {
+            width: 48px;
+            height: 48px;
+            object-fit: contain; /* 確保圖示不變形 */
+        }
+    </style>
+</head>
+<body>
+
+    <h2>點擊 Logo 前往常用網站：</h2>
+
+    <div class="social-container">
+
+        <a href="https://www.google.com" target="_blank" title="Google">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJKueq1tsHBNK-60iE4zuAMN8scsdu8Uy4ak9C7_S0nQ&s=10" alt="Google">
+        </a>
+
+        <a href="https://gemini.google.com" target="_blank" title="Google Gemini">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Google_Gemini_icon_2025.svg/1280px-Google_Gemini_icon_2025.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="Google Gemini">
+        </a>
+
+        <a href="https://www.youtube.com" target="_blank" title="YouTube">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" alt="YouTube">
+        </a>
+
+        <a href="https://www.netflix.com" target="_blank" title="Netflix">
+            <img src="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/15844974/netflixlogo.0.0.1466448626.png?quality=90&strip=all&crop=1.2535702951444%2C0%2C97.492859409711%2C100&w=2400" alt="Netflix">
+        </a>
+
+        <a href="https://www.instagram.com" target="_blank" title="Instagram">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram">
+        </a>
+
+        <a href="https://www.facebook.com" target="_blank" title="Facebook">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/2021_Facebook_icon.svg" alt="Facebook">
+        </a>
+
+        <a href="https://music.apple.com" target="_blank" title="Apple Music">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Apple_Music_icon.svg/3840px-Apple_Music_icon.svg.png" alt="Apple Music">
+        </a>
+
+        <a href="https://www.chess.com" target="_blank" title="Chess.com">
+            <img src="https://play-lh.googleusercontent.com/a7R5nyeaX8lIEWdBOxjlvbyq9LcFwh3XMvNtBPEKR3LPGgdvgGrec4sJwn8tUaaSkw" alt="Chess.com">
+        </a>
+
+        <a href="https://shopee.tw" target="_blank" title="蝦皮購物">
+            <img src="https://play-lh.googleusercontent.com/BsM5f7WYnvBRlpYLCuSSMxa_IzE1WgOtqbmEkai43vjg90Wa_HewTah_7V2OFQqTKeYCyHO8jiiLUbH5JstjfQ" alt="Shopee">
+        </a>
+
+    </div>
+
+</body>
+</html>
